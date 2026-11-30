@@ -1,0 +1,6 @@
+{
+  "appId": "bf.kizambo.app",
+  "appName": "KIZAMBO",
+  "webDir": "dist",
+  "server": { "androidScheme": "https" }
+}
